@@ -5,31 +5,36 @@
 
 body, #container {
     background: none;
-    background-color: black;
+    background-color: #f2f2f2;
     text-shadow: none;
-    color: white;
+    color: #000000;
     font-size: 100%;
     font-weight: 300;
 }
 
 h2 {
     font-size: large;
-    color: white;
+}
+
+header h2, h2, h4, h5, h6 {
+    color: #001f3f;
 }
 
 header h1, h1, h3, a, footer a {
     font-family: sans-serif;
-    color: orange;
+    color: #001f3f;
     font-weight: 400;
 }
 
 footer {
     margin-top: 0;
     padding-top: 0;
+    color: #000000;
 }
 
-footer a:hover {
-    color:#c5000c
+a:hover, a:focus, footer a:hover, footer a:focus {
+    color: #001f3f;
+    text-decoration: underline;
 }
 
 h2 a {
@@ -38,11 +43,28 @@ h2 a {
 }
 
 hr {
-    background-color: orange;
+    background: #001f3f;
     height: 1px;
     padding-bottom: 0;
     margin-bottom: 21px;
     margin-top: 21px;
+}
+
+.profile-photo {
+    float: right;
+    width: 220px;
+    height: auto;
+    margin: 0 0 21px 24px;
+    border-radius: 4px;
+}
+
+@media screen and (max-width: 480px) {
+    .profile-photo {
+        float: none;
+        display: block;
+        max-width: 100%;
+        margin: 0 auto 21px;
+    }
 }
 
 sup {
