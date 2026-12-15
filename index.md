@@ -15,7 +15,7 @@ He earned an MS in Applied Mathematics from DePaul University (March 2025). (He 
 ## Preprints:
 * [A universe operator and a successor for polynomial universes](https://arxiv.org/abs/2612.16606)
 * [When is the Rezk completion of a polynomial closed under Σ and Π?](https://arxiv.org/abs/2612.16604)
-* [Small univalent universes and a univalent superuniverse: reflection, higher induction-recursion and Cartesian cubical sets](https://hal.science/hal-05906645v1)
+* [Small univalent universes and a univalent superuniverse: reflection, higher induction-recursion and Cartesian cubical sets](https://hal.science/hal-05906645v1)[PDF](/notes/superuniverse-schmid.pdf)
 * [Applied Sheaf Theory For Multi-agent Artificial Intelligence (Reinforcement Learning) Systems: A Prospectus](https://arxiv.org/abs/2504.17700)
 * [With F. Tohmé and W. Chin, Sheaf Subcategories of Quiver Representations](https://arxiv.org/abs/2510.23580)
 
